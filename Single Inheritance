@@ -1,0 +1,36 @@
+#include<iostream>
+using namespace std;
+
+class Person
+{
+public:
+    string name;
+    int age;
+};
+
+class Student : public Person
+{
+public:
+    int roll;
+    float marks;
+
+    void display()
+    {
+        cout<<"Name : "<<name<<endl;
+        cout<<"Age : "<<age<<endl;
+        cout<<"Roll : "<<roll<<endl;
+        cout<<"Marks : "<<marks;
+    }
+};
+
+int main()
+{
+    Student s;
+
+    s.name = "Rahul";
+    s.age = 20;
+    s.roll = 101;
+    s.marks = 85;
+
+    s.display();
+}
